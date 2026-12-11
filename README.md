@@ -61,7 +61,6 @@ sin auditar.
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | **[GearStack](https://github.com/KmodeException/gearstack)** | Micro-SaaS multi-tenant de inventario de herramientas y activos. Búsqueda instantánea, historial de movimientos, exportación CSV y facturación por webhook | Django · HTMX · PostgreSQL · Redis · AGPL-3.0-only |
-| **Motor de narrativa multi-agente** | IA 100% local para escribir y generar lore de juego: tres agentes encadenados, metacognición con memoria vectorial y exportación a JSON para Godot | Python · Ollama · llama.cpp · ChromaDB — *en diseño* |
 | **Simulador de vida procedural** | Roguelike medieval en un planeta generado por semilla: reinos con cultura propia, ciclo vital completo y combate de acción en tiempo real | Godot 4 · GDScript · assets CC0 |
 
 <p align="center">
