@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="KmodeException">
+  <defs>
+    <radialGradient id="g1" cx="0.27" cy="0.40" r="0.42">
+      <stop offset="0%" stop-color="#ff2d55" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ff2d55" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0.80" cy="0.27" r="0.32">
+      <stop offset="0%" stop-color="#960a20" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#960a20" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neon" x="-30%" y="-50%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="b1"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b2"/>
+      <feMerge><feMergeNode in="b1"/><feMergeNode in="b2"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" fill="#060609"/>
+  <rect width="1200" height="300" fill="url(#g1)"/>
+  <rect width="1200" height="300" fill="url(#g2)"/>
+  <g stroke="#ff2d55" stroke-opacity="0.09" fill="none">
+    <path d="M0 198 H1200 M0 209 H1200 M0 222 H1200 M0 237 H1200 M0 254 H1200 M0 274 H1200 M0 297 H1200"/>
+    <path d="M600 198 L-120 300 M645 198 L80 300 M690 198 L280 300 M735 198 L480 300
+             M780 198 L680 300 M825 198 L880 300 M870 198 L1080 300 M915 198 L1280 300
+             M960 198 L1480 300 M1005 198 L1680 300 M1050 198 L1880 300 M1095 198 L2080 300"/>
+  </g>
+  <g stroke="#ff2d55" stroke-opacity="0.7" stroke-width="2" fill="none">
+    <path d="M22 22 h28 M22 22 v28"/><path d="M1178 22 h-28 M1178 22 v28"/>
+    <path d="M22 278 h28 M22 278 v-28"/><path d="M1178 278 h-28 M1178 278 v-28"/>
+  </g>
+  <rect x="0" y="34" width="1200" height="1" fill="#ff2d55" fill-opacity="0.10"/>
+  <rect x="36" y="34" width="294" height="1" fill="#ff2d55" fill-opacity="0.55" filter="url(#soft)"/>
+  <text x="52" y="70" font-family="'Courier New',monospace" font-size="17" letter-spacing="3"
+        fill="#ff2d55" fill-opacity="0.95">~/kmodeexception</text>
+  <rect x="228" y="53" width="13" height="18" fill="#ff2d55" fill-opacity="0.95"/>
+  <text x="50" y="160" font-family="Impact,'Arial Narrow','Helvetica Neue',sans-serif" font-size="94"
+        letter-spacing="2" fill="#ff2d55" fill-opacity="0.9" filter="url(#neon)">KMODE</text>
+  <text x="52" y="196" font-family="Impact,'Arial Narrow',sans-serif" font-size="38"
+        fill="none" stroke="#ff2d55" stroke-opacity="0.5" stroke-width="1.4" letter-spacing="5">EXCEPTION</text>
+  <text x="54" y="228" font-family="'Courier New',monospace" font-size="13" fill="#84848f" letter-spacing="2">PYTHON / DJANGO / GODOT / LOCAL-FIRST AI</text>
+  <g>
+    <rect x="790" y="52" width="358" height="162" fill="none" stroke="#ff2d55" stroke-opacity="0.25"/>
+    <g stroke="#ff2d55" stroke-width="2.5" fill="none">
+      <path d="M790 52 h20 M790 52 v20"/><path d="M1148 52 h-20 M1148 52 v20"/>
+      <path d="M790 214 h20 M790 214 v-20"/><path d="M1148 214 h-20 M1148 214 v-20"/>
+    </g>
+    <g font-family="'Courier New',monospace" font-size="13">
+      <text x="810" y="79" fill="#84848f">LANG</text>
+      <text x="1128" y="79" fill="#ff2d55" text-anchor="end">PY / DJ</text>
+      <text x="810" y="109" fill="#84848f">GAME</text>
+      <text x="1128" y="109" fill="#ff2d55" text-anchor="end">GODOT 4.7</text>
+      <text x="810" y="139" fill="#84848f">AI</text>
+      <text x="1128" y="139" fill="#ff2d55" text-anchor="end">LOCAL</text>
+      <text x="810" y="169" fill="#84848f">LICENSE</text>
+      <text x="1128" y="169" fill="#ff2d55" text-anchor="end">AGPL-3.0</text>
+      <text x="810" y="199" fill="#84848f">STATUS</text>
+      <text x="1128" y="199" fill="#ff2d55" text-anchor="end">BUILDING</text>
+    </g>
+    <g stroke="#ff2d55" stroke-opacity="0.16">
+      <path d="M810 90 H1128 M810 120 H1128 M810 150 H1128 M810 180 H1128"/>
+    </g>
+    <rect x="810" y="205" width="318" height="4" fill="none" stroke="#ff2d55" stroke-opacity="0.45"/>
+    <rect x="811" y="206" width="228" height="2" fill="#ff2d55"/>
+  </g>
+  <g fill="#000" fill-opacity="0.10">
+    <rect y="0" width="1200" height="1"/><rect y="4" width="1200" height="1"/><rect y="8" width="1200" height="1"/>
+  </g>
+</svg>
